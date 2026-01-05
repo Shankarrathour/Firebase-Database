@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1028484486592",
+    "project_id": "sign-up-database-df2b3",
+    "storage_bucket": "sign-up-database-df2b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1028484486592:android:cb261b543259354e4b2425",
+        "android_client_info": {
+          "package_name": "com.example.firebasedatabase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcMUeV7ESWJytSDcoOhDoxW8JJuOar6aU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
